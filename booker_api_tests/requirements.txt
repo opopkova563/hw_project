@@ -1,0 +1,6 @@
+requests==2.34.2
+pytest==9.2.0
+allure-pytest==2.16.2
+pydantic==2.14.4
+python-dotenv==1.2.4
+Faker==40.69.0
